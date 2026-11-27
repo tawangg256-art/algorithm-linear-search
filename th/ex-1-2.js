@@ -9,7 +9,14 @@
     - เมื่อ Algorithm นี้ทำงาน จะต้องเห็นผลลัพธ์ด้านล่าง
 */
 
-// Start coding here
+function findIfProductsExist(products, targetProduct) {
+    for (let i = 0; i < products.length; i++) {
+        if (products[i].name === targetProduct) {
+            return i
+        }
+    }
+    return -1
+}
 
 const products = [
   { id: 2, name: "Desk Chair", price: 300, category: "Furniture", zone: "C" },
